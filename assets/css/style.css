@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+header ul {
+    background-color: orange;
+    display: flex;
+    padding: 10px;
+    list-style: none;
+    justify-content: space-around;
+    gap: 20px;
+}
+h2 {
+    text-align: center;
+    margin: 20px 0;
+    color: orange;
+}
+li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+.container {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    background: url('../images/img1.jpg') center/cover no-repeat;
+}
+.form-group {
+    display: flex;
+    margin-bottom: 16px;
+}
+label {
+    width: 150px;
+    align-self: center;
+    color: white;
+}
+.btn {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+.number-card-section {
+  text-align: center;
+  padding: 50px 0;
+  background: #f8f9fa;
+}
+
+.number-card-section h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  padding: 20px 40px;
+  width: 200px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card h3 {
+  font-size: 32px;
+  color: #007bff; 
+  margin: 0;
+}
+
+.card p {
+  margin-top: 10px;
+  color: #555;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+footer {
+  background-color: #000;
+  color: #fff; 
+  text-align: center;
+  padding: 20px 0;
+  font-size: 14px;
+  margin-top: 40px;
+}
+
+footer p {
+  margin: 0;
+  letter-spacing: 0.5px;
+}
